@@ -1,0 +1,205 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  background: linear-gradient(160deg, #1A535C 0%, #0d3d47 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 120px 24px 80px;
+  overflow: hidden;
+}
+
+.heroInner {
+  position: relative;
+  z-index: 2;
+  max-width: 620px;
+  text-align: center;
+}
+
+.tagline {
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: 13px;
+  color: var(--color-accent);
+  letter-spacing: 0.5px;
+  margin-bottom: 18px;
+}
+
+.name {
+  font-family: var(--font-display);
+  font-size: 52px;
+  font-weight: 600;
+  color: var(--color-sun);
+  line-height: 1.05;
+  margin-bottom: 24px;
+}
+
+.bio {
+  font-size: 16px;
+  color: rgba(255,255,255,0.85);
+  max-width: 520px;
+  margin: 0 auto 36px;
+  line-height: 1.7;
+}
+
+.ctas {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btnPrimary, .btnOutline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 26px;
+  border-radius: var(--radius-pill);
+  font-size: 14px;
+  font-weight: 600;
+  font-family: var(--font-body);
+  transition: transform var(--transition), background var(--transition), color var(--transition);
+  cursor: pointer;
+}
+
+.btnPrimary {
+  background: var(--color-accent);
+  color: var(--color-primary);
+  border: 2px solid var(--color-accent);
+}
+.btnPrimary:hover { transform: translateY(-2px); }
+
+.btnOutline {
+  background: transparent;
+  color: var(--color-sun);
+  border: 2px solid var(--color-sun);
+}
+.btnOutline:hover {
+  background: var(--color-sun);
+  color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+.scrollHint {
+  position: absolute;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: bounce 2s ease-in-out infinite;
+  z-index: 2;
+}
+@keyframes bounce {
+  0%,100% { transform: translate(-50%, 0); }
+  50%     { transform: translate(-50%, 8px); }
+}
+
+/* Thompson quote */
+.quoteBlock {
+  background: var(--color-primary);
+  padding: 100px 24px;
+  text-align: center;
+  position: relative;
+}
+.bigQuote {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 22px;
+  color: var(--color-sun);
+  max-width: 720px;
+  margin: 0 auto;
+  line-height: 1.55;
+  position: relative;
+  z-index: 1;
+}
+.qFooter {
+  display: block;
+  margin-top: 20px;
+  font-size: 14px;
+  color: var(--color-accent);
+  font-style: normal;
+}
+.qMarkL, .qMarkR {
+  position: absolute;
+  font-family: var(--font-display);
+  color: var(--color-accent);
+  font-size: 140px;
+  line-height: 1;
+  opacity: 0.6;
+}
+.qMarkL { top: 40px; left: 8%; }
+.qMarkR { bottom: 0px; right: 8%; }
+
+/* Recent works */
+.recent {
+  padding: 80px 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sectionHeading {
+  font-family: var(--font-display);
+  font-size: 32px;
+  color: var(--color-primary);
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 36px;
+}
+
+.pill {
+  padding: 8px 18px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(26,83,92,0.25);
+  background: transparent;
+  font-size: 13px;
+  color: var(--color-primary);
+  font-weight: 500;
+  transition: all var(--transition);
+}
+.pill:hover { border-color: var(--color-accent); color: var(--color-accent); }
+.pillActive {
+  background: var(--color-accent);
+  color: #fff;
+  border-color: var(--color-accent);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* Skills */
+.skills {
+  padding: 60px 32px 100px;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+.skillRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 28px;
+}
+.skill {
+  padding: 8px 18px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(135deg, #E3F0F1, #E0F7F5);
+  color: var(--color-primary);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+@media (max-width: 600px) {
+  .name { font-size: 38px; }
+  .bigQuote { font-size: 18px; }
+  .qMarkL, .qMarkR { font-size: 80px; }
+}

@@ -1,0 +1,19 @@
+:root {
+  --color-primary: #1A535C;
+  --color-primary-dark: #0d3d47;
+  --color-accent: #4ECDC4;
+  --color-bg: #F7FFF7;
+  --color-coral: #FF6B6B;
+  --color-sun: #FFE66D;
+  --color-text: #2d2d2d;
+  --color-muted: #666;
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-logo: 'Lavishly Yours', cursive;
+  --radius-card: 14px;
+  --radius-pill: 24px;
+  --shadow-card: 0 4px 16px rgba(26, 83, 92, 0.08);
+  --shadow-card-hover: 0 8px 28px rgba(26, 83, 92, 0.16);
+  --transition: 0.25s ease;
+  --navbar-height: 68px;
+}

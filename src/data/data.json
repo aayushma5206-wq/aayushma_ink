@@ -1,0 +1,118 @@
+{
+  "works": [
+    {
+      "id": 2,
+      "title": "Underlying Influence: 'Gender Roles In Health'",
+      "type": "essay",
+      "date": "2026-06-18",
+      "excerpt": "Gender roles are not just social scripts, they are silent determinants of health. The box society puts you in defines your stress load, your economic security, your self-esteem, and how long you live.",
+      "content": "Gender roles are not just social scripts, they are silent determinants of health. The box society puts you in defines your stress load, your economic security, your self-esteem, and how long you live.\n\nIn Nepal, as in much of the world, the expectations placed on women and men begin at birth. A girl is taught to serve, to soften her voice, to put her body last. A boy is taught to suppress, to provide, to never appear weak. These instructions might seem cultural, even harmless, but they accumulate inside the body as chronic stress, untreated illness, and shortened life expectancy.\n\nWomen in rural Nepal still walk hours for water, eat last in their own homes, and delay menstrual hygiene products because of stigma. Men carry the silent burden of being the sole earner, often turning to alcohol or migration, both of which carve years off their lives.\n\nPublic health cannot keep treating symptoms while ignoring the script. To heal a nation, we have to question the roles we hand to its children.\n\nUntil we do, the prescription pad will never be enough."
+    },
+    {
+      "id": 3,
+      "title": "Summer",
+      "type": "poem",
+      "date": "2026-06-18",
+      "excerpt": "Ahh! this air, I have felt it before, I am kinda familiar with it. It is announcing that summer is on the way...",
+      "content": "Ahh! this air,\nI have felt it before,\nI am kinda familiar with it.\nIt is announcing that summer is on the way.\n\nThe mango leaves are whispering,\nthe koel is tuning her throat,\nthe afternoon is slowing down,\nstretching long shadows across the verandah.\n\nSummer doesn't arrive,\nshe returns,\nlike an old friend\nwith dust on her feet and stories in her hair.\n\nI open the windows wider.\nI let her in."
+    },
+    {
+      "id": 4,
+      "title": "Journey of fear & acceptance: First Menstruation",
+      "type": "essay",
+      "date": "2026-06-18",
+      "excerpt": "Menstruation is the natural, life-changing and significant biological process of a female's life.",
+      "content": "Menstruation is the natural, life-changing and significant biological process of a female's life.\n\nAnd yet, for so many of us, the first drop of blood arrives wrapped in fear instead of celebration. I was eleven. I remember the silence more than the stain. The instructions whispered, the doors closed, the food kept separate.\n\nIn many Nepali households, a menstruating girl is asked to step away — from the kitchen, from worship, from her own brothers. We are told it is tradition. We are told it is purity. But a young girl learns only one thing: that her body has become a problem.\n\nAcceptance came slowly, in books, in friendships, in the quiet rebellion of asking why. I learned my body was not a temple to be hidden, but a continent to be understood.\n\nIf I could write to my eleven-year-old self, I would tell her: you are not unclean. You are arriving."
+    },
+    {
+      "id": 5,
+      "title": "बिहानी",
+      "type": "nepali poem",
+      "date": "2026-06-18",
+      "excerpt": "हरेक दिन यस्तो होस् कि बिहानको चिनी बिनाको चियाले पनि मनमा मिठास ल्याओस्...",
+      "content": "हरेक दिन यस्तो होस् कि\nबिहानको चिनी बिनाको चियाले पनि\nमनमा मिठास ल्याओस्।\n\nझ्यालबाट छिर्ने घामले\nनिदाएको आत्मालाई सुम्सुम्याओस्,\nर चराहरूको गीतले\nभित्रको शान्तिलाई जगाओस्।\n\nहरेक बिहानी एउटा नयाँ पन्ना हो,\nलेख्न बाँकी,\nमेरै हातले।"
+    },
+    {
+      "id": 6,
+      "title": "Isn't it .......?",
+      "type": "short article",
+      "date": "2026-06-18",
+      "excerpt": "DREAMS shattered, IMAGINATIONS are vanishing, VISUALISATION are becoming illusions...",
+      "content": "DREAMS shattered, IMAGINATIONS are vanishing, VISUALISATION are becoming illusions.\n\nIsn't it strange how the same world that once felt like a playground of possibility slowly tightens around us, until even hope begins to feel like a luxury?\n\nWe scroll, we compare, we collapse quietly. We chase a version of ourselves designed by everyone but us.\n\nMaybe the rebellion is small. Maybe it is choosing to dream again, even when the world calls it naive. Maybe it is closing the screen and opening a notebook. Maybe it is remembering that the imagination is the only place that has never belonged to anyone else.\n\nIsn't it worth protecting?"
+    }
+  ],
+  "books": [
+    {
+      "id": 1,
+      "title": "The God of Small Things",
+      "author": "Arundhati Roy",
+      "note": "Reading this felt like walking through a monsoon — every sentence soaked me.",
+      "status": "read",
+      "genre": "fiction",
+      "spineColor": "#4ECDC4"
+    },
+    {
+      "id": 2,
+      "title": "Wild",
+      "author": "Cheryl Strayed",
+      "note": "A reminder that some healing has to be walked, not talked.",
+      "status": "read",
+      "genre": "memoir",
+      "spineColor": "#FF6B6B"
+    },
+    {
+      "id": 3,
+      "title": "When Breath Becomes Air",
+      "author": "Paul Kalanithi",
+      "note": "Currently reading. Every page is making me rethink why I chose public health.",
+      "status": "reading",
+      "genre": "memoir",
+      "spineColor": "#1A535C"
+    },
+    {
+      "id": 4,
+      "title": "Palpasa Cafe",
+      "author": "Narayan Wagle",
+      "note": "Nepal in ink. I keep returning to it.",
+      "status": "read",
+      "genre": "fiction",
+      "spineColor": "#FFE66D"
+    },
+    {
+      "id": 5,
+      "title": "Bad Feminist",
+      "author": "Roxane Gay",
+      "note": "On my list. I want to underline every page.",
+      "status": "want to read",
+      "genre": "essays",
+      "spineColor": "#FF6B6B"
+    },
+    {
+      "id": 6,
+      "title": "The Poetry of Rilke",
+      "author": "Rainer Maria Rilke",
+      "note": "I read one poem before bed. It rearranges me.",
+      "status": "reading",
+      "genre": "poetry",
+      "spineColor": "#4ECDC4"
+    }
+  ],
+  "blogs": [
+    {
+      "id": 1,
+      "title": "On the quiet practice of writing",
+      "date": "2026-06-18",
+      "excerpt": "Some mornings I write because I have something to say. Most mornings I write to find out what I might say.",
+      "content": "Some mornings I write because I have something to say. Most mornings I write to find out what I might say.\n\nWriting is less revelation, more excavation. I sit down with a cup of tea and a half-formed feeling, and I dig until the feeling has edges, a name, a shape I can hand to someone else.\n\nI do not believe in waiting for inspiration. I believe in showing up. Inspiration is a shy animal — it only comes out when it sees you have left the door open for long enough.\n\nThis blog is my open door.",
+      "tags": ["reflections", "writing"]
+    },
+    {
+      "id": 2,
+      "title": "Public health, in the small things",
+      "date": "2026-06-10",
+      "excerpt": "I am studying public health, but the lessons I remember most happened far away from any lecture hall.",
+      "content": "I am studying public health, but the lessons I remember most happened far away from any lecture hall.\n\nThe woman selling tomatoes who told me her back has hurt for twenty years but she cannot afford a day of rest. The boy at the clinic who came in for asthma and left with a prescription he could not read. The grandmother who said she did not need a doctor — she needed someone to listen.\n\nPublic health begins where policy ends and people begin. I am learning to listen first.",
+      "tags": ["public health", "reflections"]
+    }
+  ]
+}

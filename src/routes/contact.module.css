@@ -1,0 +1,117 @@
+.page { background: linear-gradient(to bottom, var(--color-primary) 0, var(--color-primary) 300px, var(--color-bg) 300px); }
+
+.hero {
+  padding: calc(var(--navbar-height) + 50px) 32px 40px;
+  text-align: center;
+  color: var(--color-bg);
+}
+.hero h1 {
+  font-family: var(--font-display);
+  font-size: 42px;
+  color: var(--color-sun);
+  margin-bottom: 10px;
+}
+.hero p {
+  font-family: var(--font-display);
+  font-style: italic;
+  color: var(--color-accent);
+  font-size: 17px;
+}
+
+.body {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 32px 100px;
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.card {
+  background: #fff;
+  border-radius: var(--radius-card);
+  padding: 28px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.contactRow {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 10px;
+  border-radius: 12px;
+  transition: background var(--transition);
+}
+.contactRow:hover { background: rgba(78,205,196,0.08); }
+.contactRow strong {
+  display: block;
+  color: var(--color-primary);
+  font-family: var(--font-display);
+  font-size: 18px;
+}
+.contactRow span:last-child { font-size: 13px; color: var(--color-muted); display: block; }
+
+.iconBubble {
+  width: 42px; height: 42px; flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--color-accent);
+  color: var(--color-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.form {
+  background: #fff;
+  border-radius: var(--radius-card);
+  padding: 28px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.form h2 {
+  font-family: var(--font-display);
+  font-size: 26px;
+  color: var(--color-primary);
+  margin-bottom: 4px;
+}
+.form label {
+  display: flex; flex-direction: column; gap: 6px;
+  font-size: 13px;
+  color: var(--color-primary);
+  font-weight: 500;
+}
+.form input, .form textarea {
+  padding: 12px 14px;
+  border: 1px solid rgba(26,83,92,0.2);
+  border-radius: 10px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--color-text);
+  background: var(--color-bg);
+  transition: border-color var(--transition);
+}
+.form input:focus, .form textarea:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}
+.sendBtn {
+  align-self: flex-start;
+  padding: 12px 28px;
+  background: var(--color-primary);
+  color: var(--color-sun);
+  border: none;
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+  font-size: 14px;
+  transition: transform var(--transition);
+}
+.sendBtn:hover { transform: translateY(-2px); }
+
+@media (max-width: 760px) {
+  .body { grid-template-columns: 1fr; }
+}

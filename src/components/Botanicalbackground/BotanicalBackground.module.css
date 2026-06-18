@@ -1,0 +1,51 @@
+.wrap {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.leaf, .petals, .butterfly {
+  position: absolute;
+  opacity: 0.2;
+}
+
+.leaf { width: 80px; height: 80px; }
+.l1 { top: 8%; left: 6%; opacity: 0.18; }
+.l2 { top: 18%; right: 10%; width: 60px; height: 60px; opacity: 0.22; }
+.l3 { bottom: 14%; left: 12%; width: 100px; height: 100px; opacity: 0.14; }
+.l4 { bottom: 8%; right: 14%; width: 70px; height: 70px; opacity: 0.10; }
+
+.petals { width: 50px; height: 50px; opacity: 0.18; }
+.p1 { top: 30%; left: 22%; }
+.p2 { bottom: 25%; right: 25%; }
+
+.butterfly {
+  width: 70px; height: 50px;
+  top: 40%; right: 18%;
+  opacity: 0.16;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .l1 { animation: float 11s ease-in-out infinite; }
+  .l2 { animation: float 13s ease-in-out infinite; animation-delay: -2s; }
+  .l3 { animation: float 14s ease-in-out infinite; animation-delay: -4s; }
+  .l4 { animation: float 9s  ease-in-out infinite; animation-delay: -1s; }
+  .p1 { animation: drift 12s ease-in-out infinite; }
+  .p2 { animation: drift 10s ease-in-out infinite; animation-delay: -3s; }
+  .butterfly { animation: flutter 8s ease-in-out infinite; }
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0) rotate(0deg); }
+  50%     { transform: translateY(-20px) rotate(5deg); }
+}
+@keyframes drift {
+  0%,100% { transform: translate(0,0) rotate(0deg); }
+  50%     { transform: translate(15px,-12px) rotate(8deg); }
+}
+@keyframes flutter {
+  0%,100% { transform: translate(0,0) scale(1); }
+  50%     { transform: translate(-30px,-20px) scale(1.05); }
+}
